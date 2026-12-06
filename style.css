@@ -43,12 +43,13 @@ body:has(.hero) header,
 .hero,
 body:has(.hero) .tile input:checked + span {
   background: var(--registration-red);
-  color: var(--registration-ink);
+  color: #fff;
+  text-shadow: 0 1px 2px #260a10;
 }
 body:has(.hero) .brand span,
-.hero .ornament,
-.hero dt { color: var(--registration-ink); }
-.hero dl { border-top-color: #260a1066; }
+.hero .ornament { color: #edc77a; }
+.hero dt { color: inherit; }
+.hero dl { border-top-color: #ffffff70; }
 body:has(.hero) .tile span { background: #fce7e9; }
 body:has(.hero) .tile:hover span { background: #f9cbd1; }
 body:has(.hero) .muted,
