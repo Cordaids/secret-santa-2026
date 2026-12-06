@@ -33,5 +33,29 @@ a{color:#215742}.login button{margin-top:.8rem}.alert{background:#f9e9d6;border-
 .table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}
 th,td{padding:.65rem;border-bottom:1px solid #e2ddd0;vertical-align:top}
 td button{margin-top:.3rem;padding:.3rem .65rem}footer{text-align:center;padding:1rem;color:#51655d;font-size:.85rem}
+
+body:has(.hero) {
+  --registration-red: #EF3A4F;
+  --registration-ink: #260a10;
+  color: var(--registration-ink);
+}
+body:has(.hero) header,
+.hero,
+body:has(.hero) .tile input:checked + span {
+  background: var(--registration-red);
+  color: var(--registration-ink);
+}
+body:has(.hero) .brand span,
+.hero .ornament,
+.hero dt { color: var(--registration-ink); }
+.hero dl { border-top-color: #260a1066; }
+body:has(.hero) .tile span { background: #fce7e9; }
+body:has(.hero) .tile:hover span { background: #f9cbd1; }
+body:has(.hero) .muted,
+body:has(.hero) footer { color: #61414a; }
+body:has(.hero) input:not([type=radio]):not([type=checkbox]) {
+  border-color: #9a7b81;
+  color: var(--registration-ink);
+}
 @media(max-width:740px){main{grid-template-columns:1fr}.hero{min-height:0}.numbers{grid-template-columns:repeat(10,minmax(0,1fr))}}
 @media(max-width:360px){.numbers{grid-template-columns:repeat(5,minmax(0,1fr))}}
